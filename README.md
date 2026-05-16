@@ -2,6 +2,10 @@
 
 A small Go terminal UI application demonstrating animated progress bar styles using Bubble Tea and Lip Gloss.
 
+![alt text](Classic.png)
+![alt text](Bounce.png)
+![alt text](Marquee.png)
+
 ## Features
 
 - **Classic progress bar**: fills from left to right based on progress percentage.
